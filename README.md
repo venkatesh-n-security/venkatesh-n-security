@@ -37,9 +37,10 @@ Senior Cyber Security Analyst with 5+ years of experience in web application, AP
 ## 📂 Portfolio Projects
 - `pentest-methodology` — My checklists for web, API, and network testing (lab-based)
 - `vuln-triage-tool` — Python tool to parse vulnerability scan exports, prioritize by CVSS, and track remediation
-- `appsec-learning-lab` — Notes and small lab exercises from my application development security learning
+- `advanced-security` — Advanced Security focus: advanced penetration testing, application security testing, advanced vulnerability management, and Azure assessments
+- `security-findings` — Sanitized lab finding write-ups, including the full OWASP Top 10 (2021) set
 
-> All projects here are lab work and personal learning. No employer or client findings are shared.
+> All projects here are lab work. No employer or client findings are shared.
 
 ## 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/venkatesh-n-976900384
