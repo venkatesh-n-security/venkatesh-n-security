@@ -30,8 +30,9 @@ Senior Cyber Security Analyst with 5+ years of experience in web application, AP
 - CCNA
 - Penetration Testing Essential Training (2021) — Malcolm Shore
 
-## 🌱 Currently Learning
-- **Application Development Security** — secure SDLC, secure code review fundamentals, threat modeling, and how developers build and ship secure applications. Learning in progress — building lab projects in this area, not a claimed job experience.
+## 🚀 Advanced Security — Current Market Focus
+- **Advanced Security** — advanced penetration testing and application security testing, advanced vulnerability management and prioritization, threat hunting, and Azure security assessments aligned to current market demand
+- Focus areas: advanced web/API exploitation techniques, application security in modern development pipelines, cloud (Azure) security hardening, and automation-driven security testing
 
 ## 📂 Portfolio Projects
 - `pentest-methodology` — My checklists for web, API, and network testing (lab-based)
