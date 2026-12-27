@@ -1,0 +1,45 @@
+# Hi, I'm Venkatesh N 👋
+
+**Senior Cyber Security Analyst | Penetration Testing | Vulnerability Management | Application Security**
+📍 Grapevine, TX, USA
+
+Senior Cyber Security Analyst with 5+ years of experience in web application, API, network, and thick-client penetration testing, vulnerability management, and Azure / CIS Benchmark assessments.
+
+## 🔐 What I Do
+- Web, API, network, and thick-client penetration testing
+- Vulnerability management — scanning, CVSS/CWE/MITRE-based prioritization, remediation tracking and closure verification
+- Azure security and CIS Benchmark assessments
+- Threat hunting, log / IOC analysis, and incident triage support
+- Python and Ansible automation for security validation workflows
+
+## 🛠️ Tools & Technologies
+- **Testing:** Burp Suite Professional, OWASP ZAP, Postman, Nmap, Nessus, SQLMap, Metasploit, Wireshark, Kali Linux
+- **Scripting:** Python, Bash, HTML, JavaScript
+- **Automation:** Ansible
+- **Cloud / Benchmarks:** Microsoft Azure, CIS Benchmarks
+
+## 💼 Experience
+- **Senior Cyber Security Analyst — Synergy Assured** (May 2024 – Present)
+- **Security Analyst — Jain Technologies, India** (Jul 2020 – Apr 2023)
+
+## 🎓 Education
+- **MS, Information Technology Management** — Cumberland University (May 2023 – Dec 2024)
+- **B.Tech, Electronics & Communications Engineering** — KITS College, Guntur, India (Jun 2017 – May 2021)
+
+## 📜 Certifications
+- CCNA
+- Penetration Testing Essential Training (2021) — Malcolm Shore
+
+## 🌱 Currently Learning
+- **Application Development Security** — secure SDLC, secure code review fundamentals, threat modeling, and how developers build and ship secure applications. Learning in progress — building lab projects in this area, not a claimed job experience.
+
+## 📂 Portfolio Projects
+- `pentest-methodology` — My checklists for web, API, and network testing (lab-based)
+- `vuln-triage-tool` — Python tool to parse vulnerability scan exports, prioritize by CVSS, and track remediation
+- `appsec-learning-lab` — Notes and small lab exercises from my application development security learning
+
+> All projects here are lab work and personal learning. No employer or client findings are shared.
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/venkatesh-n-976900384
+- Email: venkateshnelav@gmail.com
